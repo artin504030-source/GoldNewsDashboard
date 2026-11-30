@@ -89,27 +89,27 @@
         "run_id": 46344318650,
         "run_number": 312,
         "run_attempt": 1,
-        "status": "in_progress",
-        "conclusion": "unknown",
+        "status": "completed",
+        "conclusion": "success",
         "event": "workflow_dispatch",
         "branch": "main",
         "head_sha": "5e044ed26ddf74bb30b5ea633c1295dcc5768808",
         "html_url": "https://github.com/artin504030-source/GoldNewsBot/actions/runs/46344318650",
         "created_at_utc": "2026-11-30T03:00:29Z",
-        "updated_at_utc": "2026-11-30T03:00:33Z"
+        "updated_at_utc": "2026-11-30T03:00:43Z"
       },
       "last_success": {
-        "run_id": 46338198786,
-        "run_number": 310,
+        "run_id": 46344318650,
+        "run_number": 312,
         "run_attempt": 1,
         "status": "completed",
         "conclusion": "success",
         "event": "workflow_dispatch",
         "branch": "main",
-        "head_sha": "e94f0f410aa9a7e2d6cea5b7a7625614d7b57dae",
-        "html_url": "https://github.com/artin504030-source/GoldNewsBot/actions/runs/46338198786",
-        "created_at_utc": "2026-11-30T02:00:29Z",
-        "updated_at_utc": "2026-11-30T02:00:42Z"
+        "head_sha": "5e044ed26ddf74bb30b5ea633c1295dcc5768808",
+        "html_url": "https://github.com/artin504030-source/GoldNewsBot/actions/runs/46344318650",
+        "created_at_utc": "2026-11-30T03:00:29Z",
+        "updated_at_utc": "2026-11-30T03:00:43Z"
       }
     },
     "Gold Market Telegram Delivery": {
@@ -225,5 +225,5 @@
       }
     }
   },
-  "updated_at_utc": "2026-11-30T03:00:51.482095+00:00"
+  "updated_at_utc": "2026-11-30T03:01:02.449954+00:00"
 }
