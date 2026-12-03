@@ -145,27 +145,27 @@
         "run_id": 47033909273,
         "run_number": 2546,
         "run_attempt": 1,
-        "status": "in_progress",
-        "conclusion": "unknown",
+        "status": "completed",
+        "conclusion": "success",
         "event": "workflow_run",
         "branch": "main",
         "head_sha": "ea862d0fb8e65b090814e014203d15be1271ebee",
         "html_url": "https://github.com/artin504030-source/GoldNewsBot/actions/runs/47033909273",
         "created_at_utc": "2026-12-03T04:15:43Z",
-        "updated_at_utc": "2026-12-03T04:15:46Z"
+        "updated_at_utc": "2026-12-03T04:15:55Z"
       },
       "last_success": {
-        "run_id": 47033261908,
-        "run_number": 2545,
+        "run_id": 47033909273,
+        "run_number": 2546,
         "run_attempt": 1,
         "status": "completed",
         "conclusion": "success",
         "event": "workflow_run",
         "branch": "main",
-        "head_sha": "0ee0b131cc16bb821e4778281ec771686922ecd1",
-        "html_url": "https://github.com/artin504030-source/GoldNewsBot/actions/runs/47033261908",
-        "created_at_utc": "2026-12-03T04:10:38Z",
-        "updated_at_utc": "2026-12-03T04:10:50Z"
+        "head_sha": "ea862d0fb8e65b090814e014203d15be1271ebee",
+        "html_url": "https://github.com/artin504030-source/GoldNewsBot/actions/runs/47033909273",
+        "created_at_utc": "2026-12-03T04:15:43Z",
+        "updated_at_utc": "2026-12-03T04:15:55Z"
       }
     },
     "Gold Reports Bot": {
@@ -225,5 +225,5 @@
       }
     }
   },
-  "updated_at_utc": "2026-12-03T04:15:56.696058+00:00"
+  "updated_at_utc": "2026-12-03T04:16:09.322366+00:00"
 }
