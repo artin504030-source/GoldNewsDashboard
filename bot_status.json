@@ -173,27 +173,27 @@
         "run_id": 47967716155,
         "run_number": 56,
         "run_attempt": 1,
-        "status": "in_progress",
-        "conclusion": "unknown",
+        "status": "completed",
+        "conclusion": "success",
         "event": "schedule",
         "branch": "main",
         "head_sha": "a6ce79d83dc7e7a39b049eaa5311914fe685f1af",
         "html_url": "https://github.com/artin504030-source/GoldNewsBot/actions/runs/47967716155",
         "created_at_utc": "2026-12-08T02:03:41Z",
-        "updated_at_utc": "2026-12-08T02:03:44Z"
+        "updated_at_utc": "2026-12-08T02:04:05Z"
       },
       "last_success": {
-        "run_id": 47817576516,
-        "run_number": 54,
+        "run_id": 47967716155,
+        "run_number": 56,
         "run_attempt": 1,
         "status": "completed",
         "conclusion": "success",
         "event": "schedule",
         "branch": "main",
-        "head_sha": "38fa80cf12987d94694bce71beaf077af50f5536",
-        "html_url": "https://github.com/artin504030-source/GoldNewsBot/actions/runs/47817576516",
-        "created_at_utc": "2026-12-07T12:11:56Z",
-        "updated_at_utc": "2026-12-07T12:12:21Z"
+        "head_sha": "a6ce79d83dc7e7a39b049eaa5311914fe685f1af",
+        "html_url": "https://github.com/artin504030-source/GoldNewsBot/actions/runs/47967716155",
+        "created_at_utc": "2026-12-08T02:03:41Z",
+        "updated_at_utc": "2026-12-08T02:04:05Z"
       }
     },
     "Gold Priced-In Analyst": {
@@ -225,5 +225,5 @@
       }
     }
   },
-  "updated_at_utc": "2026-12-08T02:03:52.257013+00:00"
+  "updated_at_utc": "2026-12-08T02:04:14.068047+00:00"
 }
