@@ -89,14 +89,14 @@
         "run_id": 48349885333,
         "run_number": 791,
         "run_attempt": 1,
-        "status": "in_progress",
-        "conclusion": "unknown",
+        "status": "completed",
+        "conclusion": "failure",
         "event": "workflow_dispatch",
         "branch": "main",
         "head_sha": "2f35fff6fe0943a64ca3f085ef00875e5366a106",
         "html_url": "https://github.com/artin504030-source/GoldNewsBot/actions/runs/48349885333",
         "created_at_utc": "2026-12-09T16:30:25Z",
-        "updated_at_utc": "2026-12-09T16:30:32Z"
+        "updated_at_utc": "2026-12-09T16:30:45Z"
       },
       "last_success": {
         "run_id": 48343497491,
@@ -225,5 +225,5 @@
       }
     }
   },
-  "updated_at_utc": "2026-12-09T16:30:46.552801+00:00"
+  "updated_at_utc": "2026-12-09T16:30:58.908376+00:00"
 }
