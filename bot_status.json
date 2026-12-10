@@ -86,17 +86,17 @@
     },
     "Gold Prices Bot": {
       "last_run": {
-        "run_id": 48464872224,
-        "run_number": 814,
+        "run_id": 48468660959,
+        "run_number": 815,
         "run_attempt": 1,
-        "status": "completed",
-        "conclusion": "success",
+        "status": "in_progress",
+        "conclusion": "unknown",
         "event": "workflow_dispatch",
         "branch": "main",
-        "head_sha": "92e48c4f97e6dbeede0aabe0920ec59355b858b6",
-        "html_url": "https://github.com/artin504030-source/GoldNewsBot/actions/runs/48464872224",
-        "created_at_utc": "2026-12-10T03:30:24Z",
-        "updated_at_utc": "2026-12-10T03:30:39Z"
+        "head_sha": "00e5b292abbe30950b3a77f8ac9fd8ad9a141805",
+        "html_url": "https://github.com/artin504030-source/GoldNewsBot/actions/runs/48468660959",
+        "created_at_utc": "2026-12-10T04:00:30Z",
+        "updated_at_utc": "2026-12-10T04:00:35Z"
       },
       "last_success": {
         "run_id": 48464872224,
@@ -225,5 +225,5 @@
       }
     }
   },
-  "updated_at_utc": "2026-12-10T04:00:39.896481+00:00"
+  "updated_at_utc": "2026-12-10T04:00:49.400145+00:00"
 }
