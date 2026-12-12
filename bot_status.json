@@ -58,17 +58,17 @@
     },
     "Gold News Breaking Monitor": {
       "last_run": {
-        "run_id": 48962102555,
-        "run_number": 6391,
+        "run_id": 48962567160,
+        "run_number": 6392,
         "run_attempt": 1,
-        "status": "completed",
-        "conclusion": "success",
+        "status": "in_progress",
+        "conclusion": "unknown",
         "event": "workflow_dispatch",
         "branch": "main",
-        "head_sha": "c738f8537fb6064d17c85b8c6fa9454273f76c76",
-        "html_url": "https://github.com/artin504030-source/GoldNewsBot/actions/runs/48962102555",
-        "created_at_utc": "2026-12-12T10:15:12Z",
-        "updated_at_utc": "2026-12-12T10:15:35Z"
+        "head_sha": "e5e165cef11da6da8fa23655e4b2dc2555ca0947",
+        "html_url": "https://github.com/artin504030-source/GoldNewsBot/actions/runs/48962567160",
+        "created_at_utc": "2026-12-12T10:20:12Z",
+        "updated_at_utc": "2026-12-12T10:20:16Z"
       },
       "last_success": {
         "run_id": 48962102555,
@@ -225,5 +225,5 @@
       }
     }
   },
-  "updated_at_utc": "2026-12-12T10:16:22.935727+00:00"
+  "updated_at_utc": "2026-12-12T10:20:23.757237+00:00"
 }
