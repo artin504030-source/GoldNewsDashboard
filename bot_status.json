@@ -142,30 +142,30 @@
     },
     "Gold News Analyst": {
       "last_run": {
-        "run_id": 49273572828,
-        "run_number": 6921,
-        "run_attempt": 1,
-        "status": "in_progress",
-        "conclusion": "unknown",
-        "event": "workflow_run",
-        "branch": "main",
-        "head_sha": "ed0dd10baf6a27e4cbd38d19c261637bd1b87d1e",
-        "html_url": "https://github.com/artin504030-source/GoldNewsBot/actions/runs/49273572828",
-        "created_at_utc": "2026-12-14T11:15:38Z",
-        "updated_at_utc": "2026-12-14T11:15:42Z"
-      },
-      "last_success": {
-        "run_id": 49272677141,
-        "run_number": 6920,
+        "run_id": 49273653830,
+        "run_number": 6922,
         "run_attempt": 1,
         "status": "completed",
         "conclusion": "success",
         "event": "workflow_run",
         "branch": "main",
-        "head_sha": "0475d822cba2c2e6fb30e0d423b42357ffccc3a9",
-        "html_url": "https://github.com/artin504030-source/GoldNewsBot/actions/runs/49272677141",
-        "created_at_utc": "2026-12-14T11:10:37Z",
-        "updated_at_utc": "2026-12-14T11:10:50Z"
+        "head_sha": "885bf6f76e7d30be6d72fe8e2fecd9b5189416d2",
+        "html_url": "https://github.com/artin504030-source/GoldNewsBot/actions/runs/49273653830",
+        "created_at_utc": "2026-12-14T11:16:06Z",
+        "updated_at_utc": "2026-12-14T11:16:17Z"
+      },
+      "last_success": {
+        "run_id": 49273653830,
+        "run_number": 6922,
+        "run_attempt": 1,
+        "status": "completed",
+        "conclusion": "success",
+        "event": "workflow_run",
+        "branch": "main",
+        "head_sha": "885bf6f76e7d30be6d72fe8e2fecd9b5189416d2",
+        "html_url": "https://github.com/artin504030-source/GoldNewsBot/actions/runs/49273653830",
+        "created_at_utc": "2026-12-14T11:16:06Z",
+        "updated_at_utc": "2026-12-14T11:16:17Z"
       }
     },
     "Gold Reports Bot": {
@@ -225,5 +225,5 @@
       }
     }
   },
-  "updated_at_utc": "2026-12-14T11:16:18.777728+00:00"
+  "updated_at_utc": "2026-12-14T11:16:33.490921+00:00"
 }
